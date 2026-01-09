@@ -1,0 +1,235 @@
+[
+    {
+        "Time": "25-11-20 21:00:23",
+        "ID": "TRX52369e14",
+        "belanjaan": [
+            [
+                "Americano",
+                4,
+                80000
+            ],
+            [
+                "Teh tarik",
+                2,
+                40000
+            ],
+            [
+                "Spageti",
+                3,
+                78000
+            ],
+            [
+                "ThaiTea      ",
+                4,
+                208000
+            ],
+            [
+                "Kopi Liong",
+                3,
+                21000
+            ]
+        ],
+        "Total belanja": 427000
+    },
+    {
+        "Time": "25-11-20 21:01:33",
+        "ID": "TRX423f65d0",
+        "belanjaan": [
+            [
+                "Latte Art",
+                3,
+                60000
+            ],
+            [
+                "Matcha     ",
+                3,
+                69000
+            ],
+            [
+                "Kentang Goreng",
+                3,
+                60000
+            ],
+            [
+                "Teh tarik",
+                1,
+                20000
+            ]
+        ],
+        "Total belanja": 209000
+    },
+    {
+        "Time": "25-11-20 21:04:51",
+        "ID": "TRX79734395",
+        "belanjaan": [
+            [
+                "Juice orange",
+                3,
+                60000
+            ],
+            [
+                "Juice Apple",
+                2,
+                40000
+            ],
+            [
+                "Matcha     ",
+                2,
+                46000
+            ],
+            [
+                "Latte Art",
+                3,
+                60000
+            ],
+            [
+                "Kentang Goreng",
+                3,
+                60000
+            ]
+        ],
+        "Total belanja": 266000
+    },
+    {
+        "Time": "25-11-21 17:37:58",
+        "ID": "TRXd25d20a3",
+        "belanjaan": [
+            [
+                "Matcha     ",
+                19,
+                437000
+            ]
+        ],
+        "Total belanja": 437000
+    },
+    {
+        "Time": "25-11-21 17:42:11",
+        "ID": "TRX71e63127",
+        "belanjaan": [
+            [
+                "Americano",
+                3,
+                54000
+            ],
+            [
+                "Latte Art",
+                20,
+                500000
+            ],
+            [
+                "Matcha     ",
+                33,
+                759000
+            ],
+            [
+                "Kentang Goreng",
+                10,
+                150000
+            ]
+        ],
+        "Total belanja": 1463000
+    },
+    {
+        "Time": "25-11-21 17:44:39",
+        "ID": "TRXa7ded115",
+        "belanjaan": [
+            [
+                "Americano",
+                13,
+                234000
+            ],
+            [
+                "Kopi Liong",
+                9,
+                63000
+            ],
+            [
+                "Matcha     ",
+                5,
+                115000
+            ]
+        ],
+        "Total belanja": 412000
+    },
+    {
+        "Time": "25-11-21 17:46:33",
+        "ID": "TRX1d032f43",
+        "belanjaan": [
+            [
+                "Americano",
+                3,
+                54000
+            ]
+        ],
+        "Total belanja": 54000
+    },
+    {
+        "Time": "25-11-21 18:02:41",
+        "ID": "TRXe1f2963d",
+        "belanjaan": [
+            [
+                "Americano",
+                2,
+                36000
+            ],
+            [
+                "es teh",
+                2,
+                10000
+            ],
+            [
+                "Kentang Goreng",
+                17,
+                255000
+            ]
+        ],
+        "Total belanja": 301000
+    },
+    {
+        "Time": "25-11-28 22:16:01",
+        "ID": "TRXbe6f0bcb",
+        "belanjaan": [],
+        "Total belanja": 0
+    },
+    {
+        "Time": "25-11-28 22:16:38",
+        "ID": "TRXecc30544",
+        "belanjaan": [
+            [
+                "Americano",
+                3,
+                54000
+            ]
+        ],
+        "Total belanja": 54000
+    },
+    {
+        "Time": "25-11-29 12:29:01",
+        "ID": "TRX73cf9167",
+        "belanjaan": [
+            [
+                "Americano",
+                4,
+                72000
+            ]
+        ],
+        "Total belanja": 72000
+    },
+    {
+        "Time": "26-01-08 14:27:24",
+        "ID": "TRX9bb15f98",
+        "belanjaan": [
+            [
+                "Kopi Liong",
+                4,
+                28000
+            ],
+            [
+                "Americano",
+                3,
+                54000
+            ]
+        ],
+        "Total belanja": 82000
+    }
+]

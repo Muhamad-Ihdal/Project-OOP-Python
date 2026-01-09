@@ -1,0 +1,46 @@
+[
+    {
+        "nama": "sarden",
+        "kategori": "Makanan",
+        "expierd": "2026-12-23",
+        "harga": 12000,
+        "stok": 22
+    },
+    {
+        "nama": "susu",
+        "kategori": "Makanan",
+        "expierd": "2026-11-23",
+        "harga": 7000,
+        "stok": 15
+    },
+    {
+        "nama": "tv",
+        "kategori": "Elektronik",
+        "watt": 40,
+        "garansi": 13,
+        "harga": 2200000,
+        "stok": 6
+    },
+    {
+        "nama": "minyak",
+        "kategori": "Makanan",
+        "expierd": "2026-02-12",
+        "harga": 17000,
+        "stok": 8
+    },
+    {
+        "nama": "beras",
+        "kategori": "Makanan",
+        "expierd": "2026-05-29",
+        "harga": 12000,
+        "stok": 14
+    },
+    {
+        "nama": "ac",
+        "kategori": "Elektronik",
+        "watt": 84,
+        "garansi": 24,
+        "harga": 3200000,
+        "stok": 4
+    }
+]

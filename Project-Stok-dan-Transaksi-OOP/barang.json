@@ -1,0 +1,84 @@
+{
+    "coffee": {
+        "Americano": [
+            18000,
+            5
+        ],
+        "Latte Art": [
+            25000,
+            0
+        ],
+        "Kopi Liong": [
+            7000,
+            26
+        ],
+        "Kapal api": [
+            7000,
+            39
+        ],
+        "Kopi ABC": [
+            7000,
+            39
+        ]
+    },
+    "Non Coffee": {
+        "Juice orange": [
+            15000,
+            39
+        ],
+        "Juice Apple": [
+            19000,
+            39
+        ],
+        "Oreo Milky": [
+            22000,
+            39
+        ],
+        "Teh tarik": [
+            12000,
+            39
+        ],
+        "ThaiTea      ": [
+            52000,
+            33
+        ],
+        "Matcha     ": [
+            23000,
+            10
+        ],
+        "es teh": [
+            5000,
+            26
+        ]
+    },
+    "Cemilan": {
+        "Kentang Goreng": [
+            15000,
+            12
+        ],
+        "Nasi Goreng": [
+            18000,
+            39
+        ],
+        "Spageti": [
+            26000,
+            39
+        ],
+        "Rori bakar": [
+            18000,
+            39
+        ],
+        "Senwitch": [
+            18000,
+            39
+        ],
+        "Nasi uduk": [
+            7000,
+            0
+        ],
+        "gorengan": [
+            100000,
+            0
+        ]
+    }
+}
